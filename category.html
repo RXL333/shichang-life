@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="浏览拾常生活的杯壶、收纳与生活杂货。">
+  <title>全部好物 | 拾常生活</title>
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css"><script src="js/data.js" defer></script><script src="js/main.js" defer></script>
+</head>
+<body data-page="category">
+  <div class="announcement"><div class="wrap announcement-inner"><span>为日常，添一点喜欢</span><span>EVERYDAY GOODS FOR EVERYDAY LIFE</span></div></div>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="拾常生活首页"><span class="brand-mark">拾</span><span><strong>拾常生活</strong><small>DAILY OBJECTS</small></span></a>
+    <nav class="main-nav" aria-label="主导航"><a href="index.html">首页</a><a class="active" href="category.html">全部好物</a><a href="category.html?type=drink">杯壶水具</a><a href="category.html?type=storage">居家收纳</a><a href="index.html#about">关于拾常</a></nav>
+    <div class="header-actions"><form class="header-search" action="category.html" method="get"><label class="sr-only" for="header-search">搜索商品</label><input id="header-search" name="q" placeholder="搜索好物"><button type="submit" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 4.5 4.5"></path></svg></button></form><button class="cart-trigger" type="button" aria-label="打开购物袋"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.1 12H5.1L4 8Z"></path><path d="M8 8V6a4 4 0 0 1 8 0v2"></path></svg><span id="cart-count">0</span></button></div>
+  </div></header>
+  <main>
+    <section class="catalog-intro"><div class="wrap"><div class="breadcrumbs"><a href="index.html">首页</a><span>/</span><span>全部好物</span></div><span class="eyebrow">THE DAILY COLLECTION</span><h1>为日常，挑一点喜欢</h1><p>实用，也值得被喜欢。看看有没有适合你的那一件。</p></div></section>
+    <section class="catalog-layout wrap">
+      <aside class="catalog-sidebar"><h2>商品分类</h2><p>SHOP BY CATEGORY</p><div class="category-filters" aria-label="商品分类"><button class="filter active" type="button" data-category="all">全部好物 <span>06</span></button><button class="filter" type="button" data-category="drink">杯壶水具 <span>02</span></button><button class="filter" type="button" data-category="storage">居家收纳 <span>01</span></button><button class="filter" type="button" data-category="daily">生活杂货 <span>03</span></button></div><div class="sidebar-note"><span>FOR YOUR<br>DAILY LIFE</span><p>小小物件，<br>装下生活的喜欢。</p></div></aside>
+      <div class="catalog-main"><div class="catalog-toolbar"><div><span class="eyebrow">SELECTED FOR YOU</span><h2 id="category-title">全部好物</h2><p id="result-count">共 6 件好物</p></div><label class="sort-label">排序方式 <select id="sort-products"><option value="default">默认排序</option><option value="low">价格从低到高</option><option value="high">价格从高到低</option></select></label></div><div class="product-grid catalog-grid" id="catalog-products"></div><div class="empty-state" id="empty-state" hidden><p>没有找到相关商品</p><a class="text-link" href="category.html">看看全部好物</a></div></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">拾常生活 <span>DAILY OBJECTS</span></a><p>把喜欢，放进每一天。</p></div><div class="footer-links"><div><strong>逛逛拾常</strong><a href="category.html">全部商品</a><a href="category.html?type=drink">杯壶水具</a></div><div><strong>了解我们</strong><a href="index.html#about">关于拾常</a><a href="category.html?type=daily">生活杂货</a></div></div></div><div class="wrap footer-bottom"><span>© 拾常生活 · DAILY OBJECTS</span><span>生活，从喜欢的物件开始</span></div></footer>
+  <div class="drawer-backdrop" hidden></div><aside class="cart-drawer" aria-label="购物袋" aria-hidden="true" inert><div class="drawer-header"><div><span class="eyebrow">YOUR BAG</span><h2>我的购物袋</h2></div><button class="drawer-close" type="button" aria-label="关闭购物袋">×</button></div><div id="cart-items" class="cart-items"></div><div class="drawer-bottom"><div class="cart-total"><span>合计</span><strong id="cart-total">¥0</strong></div><button class="button button-dark checkout-button" type="button">去结算</button><p>本网站为前端演示，不产生真实订单。</p></div></aside><div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

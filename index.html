@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="拾常生活，挑选温暖而实用的生活好物。">
+  <title>拾常生活 | 把喜欢放进每一天</title>
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <div class="announcement"><div class="wrap announcement-inner"><span>为日常，添一点喜欢</span><span>EVERYDAY GOODS FOR EVERYDAY LIFE</span></div></div>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="拾常生活首页"><span class="brand-mark">拾</span><span><strong>拾常生活</strong><small>DAILY OBJECTS</small></span></a>
+      <nav class="main-nav" aria-label="主导航"><a class="active" href="index.html">首页</a><a href="category.html">全部好物</a><a href="category.html?type=drink">杯壶水具</a><a href="category.html?type=storage">居家收纳</a><a href="index.html#about">关于拾常</a></nav>
+      <div class="header-actions">
+        <form class="header-search" action="category.html" method="get"><label class="sr-only" for="header-search">搜索商品</label><input id="header-search" name="q" placeholder="搜索好物"><button type="submit" aria-label="搜索"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 4.5 4.5"></path></svg></button></form>
+        <button class="cart-trigger" type="button" aria-label="打开购物袋"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.1 12H5.1L4 8Z"></path><path d="M8 8V6a4 4 0 0 1 8 0v2"></path></svg><span id="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div class="hero-copy"><span class="eyebrow hero-eyebrow">A LITTLE JOY, EVERY DAY</span><h1>把喜欢，<br>放进每一天。</h1><p>从一只顺手的杯子开始，<br>让平凡的日子，也有值得珍藏的小片刻。</p><a class="button button-light" href="category.html">逛逛生活好物</a><div class="hero-note"><span>01 / 生活提案</span><span>GOOD THINGS FOR YOU</span></div></div>
+      <div class="hero-image" role="img" aria-label="阳光下的杯子、棉麻布与绿植"><div class="hero-image-label">SOFT MOMENTS<br><span>日常的温柔时刻</span></div></div>
+    </section>
+
+    <section class="benefits wrap" aria-label="生活方式"><div><b>01</b><span>用得顺手<small>Simple & useful</small></span></div><div><b>02</b><span>自然质感<small>Made for everyday</small></span></div><div><b>03</b><span>安心选择<small>Thoughtful details</small></span></div><p>把生活过成自己喜欢的样子</p></section>
+
+    <section class="section wrap categories-section">
+      <div class="section-heading"><div><span class="eyebrow">EXPLORE BY CATEGORY</span><h2>按喜好，慢慢挑</h2><p>那些被认真挑选的日常用品</p></div><a class="text-link" href="category.html">查看全部好物</a></div>
+      <div class="category-grid">
+        <a class="category-tile" href="category.html?type=drink"><div class="category-picture shot shot-0" role="img" aria-label="随行杯"></div><div class="category-copy"><div><span>DRINKWARE</span><h3>杯壶水具</h3><p>陪伴每一次小憩</p></div><i aria-hidden="true">01</i></div></a>
+        <a class="category-tile" href="category.html?type=storage"><div class="category-picture shot shot-1" role="img" aria-label="棉绳收纳篮"></div><div class="category-copy"><div><span>STORAGE</span><h3>居家收纳</h3><p>把生活收拾得妥帖</p></div><i aria-hidden="true">02</i></div></a>
+        <a class="category-tile" href="category.html?type=daily"><div class="category-picture shot shot-2" role="img" aria-label="柔光台灯"></div><div class="category-copy"><div><span>DAILY GOODS</span><h3>生活杂货</h3><p>让日常多些温度</p></div><i aria-hidden="true">03</i></div></a>
+      </div>
+    </section>
+
+    <section class="section wrap featured-section">
+      <div class="section-heading"><div><span class="eyebrow">OUR FAVORITES</span><h2>最近喜欢的好物</h2><p>在熟悉的日常里，发现一点新鲜</p></div><a class="text-link" href="category.html">浏览所有商品</a></div>
+      <div class="product-grid" id="home-products"></div>
+    </section>
+
+    <section class="story wrap" id="about"><div class="story-copy"><span class="eyebrow">A NOTE FROM US</span><h2>好好生活，<br>从一点一滴开始。</h2><p>我们相信，喜欢的物件不必多么特别。它可以是一只常用的杯子，也可以是一盏陪你到深夜的灯。</p><p>拾起生活中简单、实用的小东西，让每天都更自在一点。</p><a class="text-link" href="category.html">发现更多好物</a></div><div class="story-image" role="img" aria-label="温暖的居家生活角落"><span>THE BEAUTY<br>OF DAILY LIFE</span></div></section>
+    <div class="closing-line wrap"><span>GOOD OBJECTS, GOOD DAYS.</span><strong>用心过好每一天</strong><span>EST. FOR DAILY LIFE</span></div>
+  </main>
+
+  <footer class="site-footer"><div class="wrap footer-inner"><div><a class="footer-brand" href="index.html">拾常生活 <span>DAILY OBJECTS</span></a><p>把喜欢，放进每一天。</p></div><div class="footer-links"><div><strong>逛逛拾常</strong><a href="category.html">全部商品</a><a href="category.html?type=drink">杯壶水具</a></div><div><strong>了解我们</strong><a href="index.html#about">关于拾常</a><a href="category.html?type=daily">生活杂货</a></div></div></div><div class="wrap footer-bottom"><span>© 拾常生活 · DAILY OBJECTS</span><span>生活，从喜欢的物件开始</span></div></footer>
+
+  <div class="drawer-backdrop" hidden></div><aside class="cart-drawer" aria-label="购物袋" aria-hidden="true" inert><div class="drawer-header"><div><span class="eyebrow">YOUR BAG</span><h2>我的购物袋</h2></div><button class="drawer-close" type="button" aria-label="关闭购物袋">×</button></div><div id="cart-items" class="cart-items"></div><div class="drawer-bottom"><div class="cart-total"><span>合计</span><strong id="cart-total">¥0</strong></div><button class="button button-dark checkout-button" type="button">去结算</button><p>本网站为前端演示，不产生真实订单。</p></div></aside>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
